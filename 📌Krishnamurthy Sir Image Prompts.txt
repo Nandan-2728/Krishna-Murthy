@@ -1,0 +1,524 @@
+Universal Art Prompt (For Scene/Environment)
+Warm watercolor portrait of a middle-aged Indian male artist with gentle, expressive eyes and calm demeanor.
+
+Soft earth-tone background with watercolor textures in sepia and orange hues.
+
+Subtle lighting that highlights facial contours with soft shadows, conveying peaceful creativity and wisdom.
+
+Simple, minimalist background with faint abstract brush strokes suggesting artistic flow.
+
+Mood is reflective, inspiring, and considerate.
+
+Illustration suitable for a comic book cover or inspirational portrait art.
+
+Character Prompt (For Figure/Faces)
+Indian male character with medium build, dark hair, kind eyes, and a serene expression.
+
+Wearing simple traditional casual clothing, such as a light kurta or shirt, reflecting modesty and focus on art.
+
+Face shows gentle wrinkles and signs of wisdom, warm natural skin tones.
+
+Natural pose, looking slightly upward or forward with thoughtful, hopeful gaze.
+
+Lighting soft and diffuse, highlighting the face and hands if in frame.
+
+Style neutral to adapt easily for watercolor, digital painting, or pencil sketch.
+
+"Arrange all comic panels with clear, thick, white borders (gutters) between each panel. Each panel should have soft watercolor style, surrounded by a uniform white border, just like classic printed comic pages. All pages must maintain this bordered multi-panel layout throughout the book."
+
+
+
+
+
+
+Watercolor comic book cover titled "Kalavida".
+Portrait of an Indian male artist in his late 40s to 50s, calm and thoughtful expression, medium build, warm skin tone, short dark hair with light gray strands. He stands in an artist studio surrounded subtly by clay sculptures, painting tools, and unfinished artworks.
+Lighting is soft and golden, highlighting his face and workspace.
+Title "Kalavida" in elegant brush calligraphy placed at upper center in deep amber watercolor texture.
+Background features abstract washed tones of ochre, soft beige, turquoise, and light sienna—suggesting creativity and warmth.
+Mood is inspirational, serene, and artistic.
+Visual composition should feel like a tribute cover—focused, clean, and expressive—with gentle watercolor texture blending character and art environment seamlessly.
+
+
+
+
+Page 2: Childhood Inspirations
+Panel 1
+
+Close-up of traditional pottery artisan’s hands shaping wet clay on a rotating wheel.
+
+Outdoor village workshop setting with soft natural daylight.
+
+Colors: Earthy browns and terracotta hues.
+
+Texture: Wet clay surface with subtle shine.
+
+Mood: Warm, inspiring focus on craftsmanship.
+
+Panel 2
+
+Medium close-up of potter’s hands molding a detailed clay sculpture.
+
+Visible clay texture, tactile feel.
+
+Background: Slightly blurred green foliage for depth.
+
+Lighting: Soft daylight highlighting hand movements.
+
+Panel 3
+
+Close-up of young boy’s face watching intently with curiosity.
+
+Warm golden hour sunlight casting gentle glow on his face.
+
+Mood: Hopeful, fascinated.
+
+Thought bubble location: Top right, rounded style. Text: "If he can do it, so can I."
+
+Panel 4
+
+Indoor rustic setting with wooden table, boys’ small hands shaping soft clay.
+
+Window casting diffused warm light creating shadows.
+
+Messy clay bits on table, atmosphere quiet and focused.
+
+Mood: Determined, quietly enthusiastic.
+
+
+
+
+Page 3: School Days
+Panel 1
+
+Classroom with large blackboard partially filled with rangoli art patterns.
+
+Teacher, middle-aged woman, gestures invitingly towards student (Krishna).
+
+Bright indoor lighting, clean white walls, and scattered desks.
+
+Mood: Warm, encouraging, energizing.
+
+Dialogue bubble near teacher: "Krishnamurthy, come decorate the board!"
+
+Panel 2
+
+Boy excitedly walking towards blackboard, classmates in soft focus watching.
+
+Classroom desks and chairs neatly arranged, posters on walls.
+
+Neutral colors with slight pastel tones for calm.
+
+Panel 3
+
+Close-up of hands drawing intricate white rangoli patterns on blackboard with chalk.
+
+Visible chalk dust and fine detail work.
+
+Focus on precision and artistry.
+
+Panel 4
+
+Smiling teacher encouraging student warmly with gentle eyes.
+
+Soft indoor light from windows with slight lens flare effect.
+
+Dialogue bubble above teacher: "You have real talent."
+
+Panel 5
+
+Close-up of boy’s proud face bathed in morning sunlight coming through window.
+
+Expression full of joy and motivation.
+
+Narration box at bottom: "Her encouragement lit the spark inside me."
+
+
+
+Page 4: Family Restrictions
+Panel 1
+
+Dimly lit modest home living room scene with a man, stern and serious, standing near a wooden chair.
+
+Shadows cast sharply on his face, muted browns and greys dominate atmosphere.
+
+Dialogue bubble above man: "Art won’t secure your future. Focus on studies."
+
+Mood: Oppressive, tense.
+
+Panel 2
+
+Small rustic kitchen corner bathed in warm yellowish light from a single bulb or candle.
+
+Young boy furtively drawing on rough paper, sitting on a wooden stool.
+
+Mood: Secretive, quiet determination.
+
+Background: Simple kitchen elements, wooden shelves, dust particles in light beam.
+
+Panel 3
+
+Close-up of the boy’s hand sketching with pencil on textured rough paper.
+
+Soft focused light highlighting paper grain and pencil lines.
+
+Mood: Hopeful intensity and passion.
+
+Narration box at panel bottom: "My passion grew quietly and secretly."
+
+
+
+
+Page 5: The Turning Point
+Panel 1
+
+Indoor family room, a middle-aged man (uncle) points appreciatively at a detailed portrait of Hrithik Roshan on the table.
+
+Warm warm lighting with soft shadows, furniture in background suggesting modest home.
+
+Mood: Encouraging and impressed.
+
+Dialogue bubble above uncle: "This is talent! You should go to Chitrakala Parishath."
+
+Panel 2
+
+Wide exterior shot of the uncle and boy walking towards an old college building with a large entrance sign reading "Chitrakala Parishath."
+
+Bright midday sun with strong shadows, architectural details in warm neutral tones.
+
+Mood: Hopeful, beginning of a journey.
+
+Panel 3
+
+The boy stepping inside a spacious, airy art college hallway filled with large windows letting in natural light.
+
+Students blurred in background, vintage tiled floors and textured walls.
+
+Colors: Mustard yellows and soft blues dominate.
+
+Mood: New beginnings, curiosity.
+
+Panel 4
+
+Interior corridor scene with students walking and chatting, relaxed atmosphere.
+
+Soft natural light casting long shadows, textured stone walls visible.
+
+Narration box bottom right: "This changed everything."
+
+
+
+
+Page 6: College Life Begins
+Panel 1
+
+Art studio space with several students working in different mediums: watercolor, pastels, graphic art.
+
+Bright interior with large windows, easels, and art supplies.
+
+Colors: Vibrant splashes of watercolor and pastels, mixed with muted neutral tones.
+
+Panel 2
+
+Medium close-up of Krishna trying watercolor brush on paper for the first time.
+
+Palette with colors visible, soft diffuse daylight on workspace.
+
+Mood: Focused curiosity.
+
+Panel 3
+
+A group of students sharing tips, one demonstrating watercolor strokes on a sheet.
+
+Smiling faces, sense of collaboration.
+
+Colors: Warm and inviting.
+
+Panel 4
+
+Medium shot of Krishna smiling and gaining confidence, with classmates in blurred background.
+
+Gentle sunlight illuminating faces.
+
+Panel 5
+
+Scene of group walking outdoors near railway station/market area with art supplies in hand, casual atmosphere.
+
+Warm ambient colors, youthful energy.
+
+
+
+
+Page 7: Demotivation & Drive
+Panel 1
+
+Outdoor scene with bystanders giving skeptical looks and comments.
+
+Man with dismissive expression saying: "What future in art?"
+
+Colors muted, cloudy weather to set a slightly gloomy mood.
+
+Panel 2
+
+Close-up of Krishna’s worried, conflicted face with soft backlight.
+
+Mood: Doubt, uncertainty.
+
+Panel 3
+
+Flashback style panel: friends and teachers encouraging Krishna, warm light.
+
+Smiling faces, supportive gestures.
+
+Panel 4
+
+Krishna looking resolute, walker on a path with sunlight breaking through clouds.
+
+Mood: Determination, hope.
+
+
+
+Page 8: Artistic Meditation
+Panel 1
+
+Krishna sitting cross-legged in a quiet room focused on sketching.
+
+Light source: soft natural light from a nearby window.
+
+Mood: Calm, introspective.
+
+Panel 2
+
+Close-up of sketchpad showing an abstract study of light and shadow on brown paper.
+
+Detail of brush strokes and pencil marks.
+
+Panel 3
+
+Side profile shot of Krishna absorbed in art, background softly blurred.
+
+Colors muted earth tones reflecting tranquility.
+
+
+
+Page 9: Street Painting Fame
+Panel 1
+
+Outdoor city street scene; Krishna painting a large colorful mural on a busy wall.
+
+Spectators of all ages watching curiously, some taking photos.
+
+Lighting: bright daylight, vibrant colors.
+
+Mood: public excitement and focus.
+
+Panel 2
+
+Close-up of children’s fascinated faces looking up at mural progress.
+
+Warm smiles, bright eyes, soft sunlight.
+
+Panel 3
+
+Medium shot of Krishna smiling proudly with crowd in background.
+
+Atmosphere energetic and positive.
+
+Panel 4
+
+Wide shot of mural completed, vibrant and detailed, with diverse crowd admiring.
+
+Colors vivid, contrasting with urban textures.
+
+Panel 5
+
+Narration box at bottom corner: "The city saw my colors."
+
+
+
+
+
+Page 10: Earning Through Art
+Panel 1
+
+Indoor academic setting; a student hands over a project sketch and money to Krishna.
+
+Room softly lit with shelves of books and art supplies.
+
+Mood: Hopeful, appreciative.
+
+Panel 2
+
+Close-up on Krishna’s hand counting money on a wooden table.
+
+Warm lighting highlighting bills and fingers.
+
+Panel 3
+
+Mid shot of Krishna looking content with a slight hopeful smile, classroom background blurred.
+
+Panel 4
+
+Narration box at bottom corner: "Art became my livelihood, not just a dream."
+
+
+
+Page 11: Achievements
+Panel 1
+
+Wide shot of Krishna painting a detailed Hampi landscape on a large canvas outdoors, bright daylight.
+
+Colors: Warm sunset tones, textured stone and greenery.
+
+Panel 2
+
+Close-up of a large sculpture at Anand Rao circle, granite stone, intricate details visible.
+
+Mood: Monumental, proud.
+
+Panel 3
+
+Medium shot of Krishna looking at his large outdoor sculpture, contemplative, softly lit by evening light.
+
+Panel 4
+
+Narration box at bottom corner: "Each work a dream realized."
+
+
+
+
+Page 12: Social Messages
+Panel 1
+
+Outdoor setting, creation of No Tobacco Day sculpture made with cigarettes and beedis, urban plaza setting.
+
+Colors: Natural daylight, varied neutral tones of cigarette butts contrasted with bright signage.
+
+Mood: Thought-provoking, advocacy.
+
+Panel 2
+
+Close-up of hands arranging cigarette pieces carefully into humanoid shape.
+
+Focus on texture and material contrast.
+
+Panel 3
+
+Wide shot of World Pollution Day installation—a human figure made of bottles, displayed in shopping mall atrium.
+
+People observing and taking photos, reflections on shiny floors.
+
+Lighting: Indoor bright with natural sunlight from glass roofing.
+
+Panel 4
+
+Medium shot of Krishna explaining the social messages to passersby, slight smile.
+
+Mood: Hopeful, purposeful.
+
+Panel 5
+
+Narration box at bottom: "Art to inspire change."
+
+
+
+
+
+Page 13: Teaching & Mentoring
+Panel 1
+
+Indoor art classroom with desks and drawing boards, Krishna enthusiastically teaching a group of attentive students.
+
+Warm natural light from windows, posters of famous art on walls.
+
+Mood: Passionate, engaging.
+
+Panel 2
+
+Medium close-up of students raising hands and asking questions, varied expressions of curiosity.
+
+Colors: Muted tones with highlights on faces.
+
+Panel 3
+
+Krishna smiling warmly while explaining, hands animated in expression.
+
+Soft light casting gentle shadows.
+
+Panel 4
+
+Narration box at bottom: "Sharing art is my joy."
+
+
+
+
+Page 14: Beyond Art
+Panel 1
+
+Krishna dancing joyfully outdoors in a garden, mid-movement with expressive body language.
+
+Colors: Bright greens and sunlight filtering through trees.
+
+Mood: Free, exuberant.
+
+Panel 2
+
+Krishna singing alone inside a room, eyes closed, emotion visible on face.
+
+Warm cozy indoor lighting with soft shadows.
+
+Panel 3
+
+Krishna sketching or sculpting various art forms, different tools and materials around.
+
+Mixed light sources, spotlight effect on artistic tools.
+
+Panel 4
+
+Narration box at bottom: "My passion knows no bounds."
+
+
+
+
+Page 15: Philosophy & Motivation
+Panel 1
+
+Krishna sitting thoughtfully, holding a paintbrush, looking into distance with soft indoor lighting.
+
+Colors: Warm earth tones, calm and reflective mood.
+
+Panel 2
+
+Close-up of Krishna speaking directly, with determined eyes.
+
+Dialogue bubble: "Focus and hard work create dreams."
+
+Panel 3
+
+Krishna standing and encouraging students seated in front, hands slightly raised in motivational posture.
+
+Natural daylight from window, optimistic tone.
+
+Panel 4
+
+Narration box at bottom: "Never stop trying."
+
+
+
+Page 16: Back Cover
+Full page scene
+
+Abstract watercolor splash background in warm, vibrant tones (orange, yellow, red).
+
+Overlay: Signature of Krishnamurthy Sir in elegant calligraphy style at bottom center.
+
+Faint translucent portrait of Krishna’s face, serene and reflective, blending softly into splash colors.
+
+No characters in foreground, pure artistic and emotional tone.
+
+Mood: Inspirational, celebratory.
+
+Text box centered near middle: “Inspired strokes, endless journey.”
+
+Lighting: Soft diffuse glow with subtle highlights.
+
